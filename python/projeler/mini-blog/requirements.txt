@@ -1,0 +1,5 @@
+# Temel gereksinimler
+sqlite3  # Python'un standart kütüphanesinde
+
+# Güvenlik için
+hashlib  # Python'un standart kütüphanesinde 
